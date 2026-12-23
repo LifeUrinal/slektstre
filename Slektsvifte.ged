@@ -47,16 +47,101 @@
 2 PLAC Tofte, Hurum, Norge
 1 SOUR @FAMINFO@
 0 @I6@ INDI
-1 NAME Ella Hjørdis /Torp/
+1 NAME Ella Hjørdis /Thoresen/
 1 SEX F
 1 FAMS @F3@
+1 FAMC @F6@
 1 BIRT
-2 DATE 1931
+2 DATE 31 MAR 1931
 1 DEAT
-2 DATE 2014
-1 NOTE Sannsynlig treff i Hurum, født 31. mars 1931, død 15. juni 2014. Familien oppgir Ella Torp. Halvorsen er et mulig fødenavn. Foreldrene og koblingen til Per Øyvind må bekreftes.
+2 DATE 15 JUN 2014
+1 NOTE Gift Torp. Født 31. mars 1931, død 15. juni 2014. Johannes oppgir Ragnar Thoresen som far. Karoline Larsen er sannsynlig mor ut fra Ragnars vielse og familiens tilknytning til Filtvet. Svelvik er et mulig fødested. Se avisfunnene under Kilder.
 1 SOUR @FAMINFO@
 1 SOUR @Spc00000003719718@
+1 SOUR @Spv00000004503112@
+0 @I12@ INDI
+1 NAME Karoline /Larsen/
+1 SEX F
+1 FAMS @F6@
+1 FAMC @F12@
+1 BIRT
+2 DATE 7 AUG 1889
+2 PLAC Østre Aker, Norge
+1 DEAT
+2 DATE APR 1961
+1 NOTE Født 7. august og døpt 29. september 1889. Gift med Ragnar 22. november 1924. Begge oppført i fødselsregisteret for Gerd i 1925. Død i april 1961 i Hurum. Sannsynlig mor til Ella. Koblingen gjelder også anene gjennom Karoline.
+1 SOUR @Spv00000004503113@
+1 SOUR @Spd00000024246382@
+1 SOUR @Spd00000027769036@
+1 SOUR @Spf01036372033671@
+1 SOUR @Spf01073680060534@
+1 SOUR @Spd00000020014646@
+1 SOUR @Spc00000001692657@
+0 @I13@ INDI
+1 NAME Ragnar /Thoresen/
+1 SEX M
+1 FAMS @F6@
+1 FAMC @F13@
+1 BIRT
+2 DATE 19 SEP 1896
+2 PLAC Svelvik, Norge
+1 DEAT
+2 DATE 29 JAN 1974
+1 NOTE Født 19. september 1896 og døpt 25. april 1897 i Svelvik. Steinarbeider på Nesodden i 1920. Gift med Karoline Larsen i Grorud sokn 22. november 1924. Død 29. januar 1974, bosatt i Hurum. Johannes oppgir Ragnar som Ellas far. Broren Thorleif Thoresen var Ellas onkel.
+1 SOUR @FAMINFO@
+1 SOUR @Spd00000009573579@
+1 SOUR @Spd00000017556040@
+1 SOUR @Spf01037128000795@
+1 SOUR @Spf01036362001737@
+1 SOUR @Spf01073678000680@
+1 SOUR @Spv00000004503112@
+1 SOUR @Spd00000020014646@
+1 SOUR @Spc00000002165824@
+0 @I24@ INDI
+1 NAME Hilda /Andresen/
+1 SEX F
+1 FAMS @F12@
+1 BIRT
+2 DATE ABT 1866
+2 PLAC Høland, Norge
+1 NOTE Mor til Karoline. Dåpen oppgir 1866, tellingen i 1910 oppgir 1867. Koblingen til Ella avhenger av Karolines morskap.
+1 SOUR @Spd00000024246382@
+1 SOUR @Spd00000027769036@
+1 SOUR @Spf01036372033671@
+0 @I25@ INDI
+1 NAME Lars /Olsen/
+1 SEX M
+1 FAMS @F12@
+1 BIRT
+2 DATE ABT 1851
+2 PLAC Fet, Norge
+1 NOTE Far til Karoline ved dåp og vielse. Sagbruksarbeider i 1910. Dåpen oppgir 1851 og tellingen 1850. Koblingen til Ella avhenger av Karolines morskap.
+1 SOUR @Spd00000024246382@
+1 SOUR @Spf01036372033671@
+1 SOUR @Spv00000004503113@
+0 @I26@ INDI
+1 NAME Maren Julie /Halvorsen/
+1 SEX F
+1 FAMS @F13@
+1 BIRT
+2 DATE 1858
+2 PLAC Enebakk, Norge
+1 NOTE Ført som Maren Julie Thoresen, født Halvorsen, ved Ragnars dåp. Familien bodde i Stor Gade i Svelvik i 1900.
+1 SOUR @Spd00000009573579@
+1 SOUR @Spd00000017556040@
+1 SOUR @Spf01037128000795@
+0 @I27@ INDI
+1 NAME Peder /Thoresen/
+1 SEX M
+1 FAMS @F13@
+1 BIRT
+2 DATE 27 JUL 1855
+2 PLAC Rygge, Norge
+1 NOTE Far til Ragnar og Thorleif. Dampskipsekspeditør i 1900. Tellingen i 1920 oppgir 27. juli 1855.
+1 SOUR @Spd00000009573579@
+1 SOUR @Spf01037128000795@
+1 SOUR @Spf01073798001606@
+1 SOUR @Spv00000004503112@
 0 @I7@ INDI
 1 NAME Thorleif /Torp/
 1 SEX M
@@ -1324,6 +1409,13 @@
 1 BIRT
 2 DATE 1861
 1 SOUR @Spd00000029023382@
+0 @I524@ INDI
+1 NAME Thorleif /Thoresen/
+1 SEX M
+1 FAMC @F13@
+1 BIRT
+2 DATE 13 AUG 1886
+1 SOUR @Spd00000009570710@
 0 @F1@ FAM
 1 HUSB @I3@
 1 WIFE @I2@
@@ -1356,6 +1448,16 @@
 2 PLAC Hurum, Norge
 2 SOUR @Skb20050107010452@
 1 CHIL @I5@
+1 SOUR @FAMINFO@
+0 @F6@ FAM
+1 HUSB @I13@
+1 WIFE @I12@
+1 NOTE Ragnar som far er oppgitt av Johannes. Karoline er sannsynlig mor.
+1 MARR
+2 DATE 22 NOV 1924
+2 PLAC Grorud, Østre Aker, Norge
+2 SOUR @Spv00000004503112@
+1 CHIL @I6@
 1 SOUR @FAMINFO@
 0 @F7@ FAM
 1 HUSB @I15@
@@ -1395,6 +1497,15 @@
 1 HUSB @I23@
 1 WIFE @I22@
 1 CHIL @I11@
+0 @F12@ FAM
+1 HUSB @I25@
+1 WIFE @I24@
+1 CHIL @I12@
+0 @F13@ FAM
+1 HUSB @I27@
+1 WIFE @I26@
+1 CHIL @I524@
+1 CHIL @I13@
 0 @F14@ FAM
 1 HUSB @I29@
 1 WIFE @I28@
@@ -2351,6 +2462,66 @@
 1 TITL Digitalarkivet · Dåp · Bernt · Klokkerbok for Røyken prestegjeld 1814-1856 (0627P)
 1 REPO @DA@
 1 NOTE https://www.digitalarkivet.no/pd00000038659427
+0 @Spd00000009573579@ SOUR
+1 TITL Digitalarkivet · Ragnar · Svelvik 1897 · Maren Julies fødenavn
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000009573579
+0 @Spd00000017556040@ SOUR
+1 TITL Digitalarkivet · Ragnar · Dåp i Svelvik 1897, klokkerbok
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000017556040
+0 @Spf01037128000795@ SOUR
+1 TITL Digitalarkivet · Familien i Stor Gade · Svelvik 1900
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01037128000795
+0 @Spf01036362001737@ SOUR
+1 TITL Digitalarkivet · Ragnar og Torleiv · Sjøholt nedre 1910
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01036362001737
+0 @Spf01073678000680@ SOUR
+1 TITL Digitalarkivet · Ragnar på Nesodden · 1920
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01073678000680
+0 @Spv00000004503112@ SOUR
+1 TITL Digitalarkivet · Ragnar og Karoline · Grorud 1924, nr. 24
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000004503112
+0 @Spv00000004503113@ SOUR
+1 TITL Digitalarkivet · Karoline Larsen · Vielse 1924, brud
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000004503113
+0 @Spd00000020014646@ SOUR
+1 TITL Digitalarkivet · Gerd · Fødselsregister for Grorud 1925, nr. 42
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000020014646
+0 @Spc00000002165824@ SOUR
+1 TITL Digitalarkivet · Ragnar Thoresen · Døde 1974
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pc00000002165824
+0 @Spd00000024246382@ SOUR
+1 TITL Digitalarkivet · Karoline · Dåp 1889, s. 89
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000024246382
+0 @Spd00000027769036@ SOUR
+1 TITL Digitalarkivet · Karoline · Dåp 1889, s. 253
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000027769036
+0 @Spf01036372033671@ SOUR
+1 TITL Digitalarkivet · Karoline og foreldrene · Fjeldhøi 1910
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01036372033671
+0 @Spf01073680060534@ SOUR
+1 TITL Digitalarkivet · Karoline på Furuset skole · 1920
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01073680060534
+0 @Spc00000001692657@ SOUR
+1 TITL Digitalarkivet · Karoline Thoresen · Døde 1961
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pc00000001692657
+0 @Spf01073798001606@ SOUR
+1 TITL Digitalarkivet · Peder og Thorleif · Svelvik 1920
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01073798001606
 0 @Spd00000017890952@ SOUR
 1 TITL Digitalarkivet · Kirkebok · Bjarne Hansen Torp (1911)
 1 REPO @DA@
@@ -2431,6 +2602,10 @@
 1 TITL Digitalarkivet · Folketelling · Amalie Olsdatter (1872)
 1 REPO @DA@
 1 NOTE https://www.digitalarkivet.no/pf01052126000588
+0 @Spd00000009570710@ SOUR
+1 TITL Digitalarkivet · Kirkebok · Thorleif Thoresen (1886)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000009570710
 0 @DA@ REPO
 1 NAME Digitalarkivet
 1 WWW https://www.digitalarkivet.no/
