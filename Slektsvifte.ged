@@ -59,99 +59,16 @@
 1 SOUR @FAMINFO@
 1 SOUR @Spc00000003719718@
 1 SOUR @Spv00000004503112@
-0 @I12@ INDI
-1 NAME Karoline /Larsen/
-1 SEX F
-1 FAMS @F6@
-1 FAMC @F12@
-1 BIRT
-2 DATE 7 AUG 1889
-2 PLAC Østre Aker, Norge
-1 DEAT
-2 DATE APR 1961
-1 NOTE Født 7. august og døpt 29. september 1889. Gift med Ragnar 22. november 1924. Begge oppført i fødselsregisteret for Gerd i 1925. Død i april 1961 i Hurum. Sannsynlig mor til Ella. Koblingen gjelder også anene gjennom Karoline.
-1 SOUR @Spv00000004503113@
-1 SOUR @Spd00000024246382@
-1 SOUR @Spd00000027769036@
-1 SOUR @Spf01036372033671@
-1 SOUR @Spf01073680060534@
-1 SOUR @Spd00000020014646@
-1 SOUR @Spc00000001692657@
-0 @I13@ INDI
-1 NAME Ragnar /Thoresen/
-1 SEX M
-1 FAMS @F6@
-1 FAMC @F13@
-1 BIRT
-2 DATE 19 SEP 1896
-2 PLAC Svelvik, Norge
-1 DEAT
-2 DATE 29 JAN 1974
-1 NOTE Født 19. september 1896 og døpt 25. april 1897 i Svelvik. Steinarbeider på Nesodden i 1920. Gift med Karoline Larsen i Grorud sokn 22. november 1924. Død 29. januar 1974, bosatt i Hurum. Johannes oppgir Ragnar som Ellas far. Broren Thorleif Thoresen var Ellas onkel.
-1 SOUR @FAMINFO@
-1 SOUR @Spd00000009573579@
-1 SOUR @Spd00000017556040@
-1 SOUR @Spf01037128000795@
-1 SOUR @Spf01036362001737@
-1 SOUR @Spf01073678000680@
-1 SOUR @Spv00000004503112@
-1 SOUR @Spd00000020014646@
-1 SOUR @Spc00000002165824@
-0 @I24@ INDI
-1 NAME Hilda /Andresen/
-1 SEX F
-1 FAMS @F12@
-1 BIRT
-2 DATE ABT 1866
-2 PLAC Høland, Norge
-1 NOTE Mor til Karoline. Dåpen oppgir 1866, tellingen i 1910 oppgir 1867. Koblingen til Ella avhenger av Karolines morskap.
-1 SOUR @Spd00000024246382@
-1 SOUR @Spd00000027769036@
-1 SOUR @Spf01036372033671@
-0 @I25@ INDI
-1 NAME Lars /Olsen/
-1 SEX M
-1 FAMS @F12@
-1 BIRT
-2 DATE ABT 1851
-2 PLAC Fet, Norge
-1 NOTE Far til Karoline ved dåp og vielse. Sagbruksarbeider i 1910. Dåpen oppgir 1851 og tellingen 1850. Koblingen til Ella avhenger av Karolines morskap.
-1 SOUR @Spd00000024246382@
-1 SOUR @Spf01036372033671@
-1 SOUR @Spv00000004503113@
-0 @I26@ INDI
-1 NAME Maren Julie /Halvorsen/
-1 SEX F
-1 FAMS @F13@
-1 BIRT
-2 DATE 1858
-2 PLAC Enebakk, Norge
-1 NOTE Ført som Maren Julie Thoresen, født Halvorsen, ved Ragnars dåp. Familien bodde i Stor Gade i Svelvik i 1900.
-1 SOUR @Spd00000009573579@
-1 SOUR @Spd00000017556040@
-1 SOUR @Spf01037128000795@
-0 @I27@ INDI
-1 NAME Peder /Thoresen/
-1 SEX M
-1 FAMS @F13@
-1 BIRT
-2 DATE 27 JUL 1855
-2 PLAC Rygge, Norge
-1 NOTE Far til Ragnar og Thorleif. Dampskipsekspeditør i 1900. Tellingen i 1920 oppgir 27. juli 1855.
-1 SOUR @Spd00000009573579@
-1 SOUR @Spf01037128000795@
-1 SOUR @Spf01073798001606@
-1 SOUR @Spv00000004503112@
 0 @I7@ INDI
 1 NAME Thorleif /Torp/
 1 SEX M
 1 FAMS @F3@
 1 FAMC @F7@
 1 BIRT
-2 DATE 1922
+2 DATE 11 DEC 1922
 2 PLAC Filtvet, Hurum, Norge
 1 DEAT
-2 DATE 2004
+2 DATE 19 OCT 2004
 1 NOTE Familien skriver Torleif. Klokkerboken bruker Thorleif. Født 11. desember 1922 og døpt 21. mai 1923. Dødsregisteret har samme fødselsdato og bostedskommune. Død 19. oktober 2004. Koblingen til Per Øyvind bygger på familieopplysningene.
 1 SOUR @FAMINFO@
 1 SOUR @Spd00000023525293@
@@ -194,10 +111,10 @@
 1 FAMS @F5@
 1 FAMC @F10@
 1 BIRT
-2 DATE 1916
+2 DATE 4 MAY 1916
 2 PLAC Hurum, Norge
 1 DEAT
-2 DATE 2006
+2 DATE 15 JUL 2006
 1 NOTE Født 4. mai og døpt 18. juni 1916. Foreldrene bodde på Tofte. I 1920 bodde hun på Ramsli nr. 3. Gift 16. april 1938, senere kjent som Gunlaug Irene Andersen. Død 15. juli 2006. Direkte kilde til Ragnars foreldre er familien.
 1 SOUR @FAMINFO@
 1 SOUR @Skb20050107010452@
@@ -211,29 +128,70 @@
 1 FAMS @F5@
 1 FAMC @F11@
 1 BIRT
-2 DATE 1915
+2 DATE 13 MAY 1915
 2 PLAC Svelvik, Norge
 1 DEAT
-2 DATE 1987
+2 DATE 5 OCT 1987
 1 NOTE Født 13. mai 1915. I dåpsinnførselen i Strømm står Johnny Kaleb Larsen. I 1920 er John Andersen pleiesønn hos Ragnvald Andersen på Furuly ved Verket. Lysningen i 1938 oppgir både Johan Larsen og pleiefaren Ragnvald. Dødsregisteret har Johnny C Andersen med samme fødselsdato. Død 5. oktober 1987.
 1 SOUR @FAMINFO@
 1 SOUR @Skb20050107010452@
 1 SOUR @Spd00000017725969@
 1 SOUR @Spf01073791002014@
 1 SOUR @Spc00000003516118@
+0 @I12@ INDI
+1 NAME Karoline /Larsen/
+1 SEX F
+1 FAMS @F6@
+1 FAMC @F12@
+1 BIRT
+2 DATE 7 AUG 1889
+2 PLAC Østre Aker, Norge
+1 DEAT
+2 DATE APR 1961
+1 NOTE Født 7. august og døpt 29. september 1889. Gift med Ragnar 22. november 1924. Begge oppført i fødselsregisteret for Gerd i 1925. Død i april 1961 i Hurum. Sannsynlig mor til Ella. Koblingen gjelder også anene gjennom Karoline.
+1 SOUR @Spv00000004503113@
+1 SOUR @Spd00000024246382@
+1 SOUR @Spd00000027769036@
+1 SOUR @Spf01036372033671@
+1 SOUR @Spf01073680060534@
+1 SOUR @Spd00000020014646@
+1 SOUR @Spc00000001692657@
+0 @I13@ INDI
+1 NAME Ragnar /Thoresen/
+1 SEX M
+1 FAMS @F6@
+1 FAMC @F13@
+1 BIRT
+2 DATE 19 SEP 1896
+2 PLAC Svelvik, Norge
+1 DEAT
+2 DATE 29 JAN 1974
+1 NOTE Født 19. september 1896 og døpt 25. april 1897 i Svelvik. Steinarbeider på Nesodden i 1920. Gift med Karoline Larsen i Grorud sokn 22. november 1924. Død 29. januar 1974, bosatt i Hurum. Johannes oppgir Ragnar som Ellas far. Broren Thorleif Thoresen var Ellas onkel.
+1 SOUR @FAMINFO@
+1 SOUR @Spd00000009573579@
+1 SOUR @Spd00000017556040@
+1 SOUR @Spf01037128000795@
+1 SOUR @Spf01036362001737@
+1 SOUR @Spf01073678000680@
+1 SOUR @Spv00000004503112@
+1 SOUR @Spd00000020014646@
+1 SOUR @Spc00000002165824@
 0 @I14@ INDI
 1 NAME Berthe Ingertha /Hansen/
 1 SEX F
 1 FAMS @F7@
 1 FAMC @F14@
 1 BIRT
-2 DATE 1888
+2 DATE 2 MAY 1888
 2 PLAC Filtvet, Hurum, Norge
-1 NOTE Født 2. mai 1888. Ved vielsen i Vestby er hun oppført som poståpner på Filtvet. I 1920 er hun skrevet Beathe Ingertha Hansen Torp.
+1 DEAT
+2 DATE 16 JUN 1969
+1 NOTE Født 2. mai 1888. Ved vielsen i Vestby er hun oppført som poståpner på Filtvet. I 1920 er hun skrevet Beathe Ingertha Hansen Torp. Død 16. juni 1969, bosatt i Hurum.
 1 SOUR @Spd00000000535598@
 1 SOUR @Spv00000002660062@
 1 SOUR @Spf01073791005737@
 1 SOUR @Spd00000023525293@
+1 SOUR @Spc00000001767087@
 0 @I15@ INDI
 1 NAME Halvard Hansen /Torp/
 1 SEX M
@@ -242,7 +200,9 @@
 1 BIRT
 2 DATE 3 MAR 1886
 2 PLAC Vestby, Norge
-1 NOTE Født 3. mars 1886. Bodde på Torp østre i 1900 og på Posthuset i 1920. Ved Thorleifs dåp står det Halvor. Vielsen er datert 13. september 1917 i Vestby og 13. oktober i Hurum. Året er sikkert. I 1891 bodde familien på Braaten i Vestby. Konfirmasjonen knytter Halvard Hansen Torp til Hans Sigvard og Mathea.
+1 DEAT
+2 DATE 13 DEC 1973
+1 NOTE Født 3. mars 1886. Bodde på Torp østre i 1900 og på Posthuset i 1920. Ved Thorleifs dåp står det Halvor. Vielsen er datert 13. september 1917 i Vestby og 13. oktober i Hurum. Året er sikkert. I 1891 bodde familien på Braaten i Vestby. Konfirmasjonen knytter Halvard Hansen Torp til Hans Sigvard og Mathea. Død 13. desember 1973, bosatt i Hurum.
 1 SOUR @Spd00000029272141@
 1 SOUR @Spf01037023001262@
 1 SOUR @Spf01036367001715@
@@ -252,6 +212,7 @@
 1 SOUR @Spd00000023525293@
 1 SOUR @Spk00000002021909@
 1 SOUR @Spf01052699000766@
+1 SOUR @Spc00000002160288@
 0 @I16@ INDI
 1 NAME Signe Kaspersen /Killingstad/
 1 SEX F
@@ -323,25 +284,28 @@
 1 FAMS @F10@
 1 FAMC @F20@
 1 BIRT
-2 DATE 1894
+2 DATE 4 SEP 1894
 2 PLAC Filtvet, Hurum, Norge
-1 NOTE Født 4. september. Bodde på Filtvedtstrand i 1900. Ved vielsen med Peder Ingolf 14. september 1912 arbeidet begge med cellulose på Tofte. Også skrevet Eliasen.
+1 DEAT
+2 DATE 18 OCT 1973
+1 NOTE Født 4. september. Bodde på Filtvedtstrand i 1900. Ved vielsen med Peder Ingolf 14. september 1912 arbeidet begge med cellulose på Tofte. Også skrevet Eliasen. Død 18. oktober 1973 i dødsregisteret, bosatt i Hurum.
 1 SOUR @Spd00000000539218@
 1 SOUR @Spf01037123000934@
 1 SOUR @Spk00000000651305@
 1 SOUR @Spv00000001378997@
 1 SOUR @Spd00000017892955@
 1 SOUR @Spf01073791004279@
+1 SOUR @Spc00000002153999@
 0 @I21@ INDI
 1 NAME Peder Ingolf /Pedersen/
 1 SEX M
 1 FAMS @F10@
 1 FAMC @F21@
 1 BIRT
-2 DATE 1891
+2 DATE 12 APR 1891
 2 PLAC Kristiania, Norge
 1 DEAT
-2 DATE 1974
+2 DATE 8 FEB 1974
 1 NOTE Født 12. april og døpt i Kampen kirke. I 1920 var han fyrbøter på Tofte. Dødsregisteret har fornavnene i motsatt rekkefølge og dødsdato 8. februar 1974.
 1 SOUR @Spd00000031352116@
 1 SOUR @Spk00000000650549@
@@ -376,6 +340,68 @@
 1 SOUR @Spv00000010873336@
 1 SOUR @Skb20060808020403@
 1 SOUR @Spc00000002106703@
+0 @I24@ INDI
+1 NAME Hilda Alette /Andreasdatter/
+1 SEX F
+1 FAMS @F12@
+1 FAMC @F24@
+1 BIRT
+2 DATE 15 MAR 1867
+2 PLAC Høland, Norge
+1 NOTE Født 15. mars 1867 ifølge dåpen og tellingen i 1910. Gift 7. juni 1889 i Høland. Karolines dåp oppgir 1866. Avhengig av Karolines kobling til Ella.
+1 SOUR @Spd00000024246382@
+1 SOUR @Spd00000027769036@
+1 SOUR @Spf01036372033671@
+1 SOUR @Spd00000022959598@
+1 SOUR @Spd00000025909768@
+1 SOUR @Spv00000003329346@
+0 @I25@ INDI
+1 NAME Lars /Olsen/
+1 SEX M
+1 FAMS @F12@
+1 FAMC @F25@
+1 BIRT
+2 DATE ABT 1851
+2 PLAC Fet, Norge
+1 NOTE Vielsen oppgir 1851 og Hestebråten. Tellingen i 1865 viser Lars med foreldre på samme sted. Tellingen fra 1910 har 1850. Avhengig av koblingen mellom Karoline og Ella.
+1 SOUR @Spd00000024246382@
+1 SOUR @Spf01036372033671@
+1 SOUR @Spv00000004503113@
+1 SOUR @Spv00000003329346@
+1 SOUR @Spf01038017001662@
+1 SOUR @Spd00000020084794@
+0 @I26@ INDI
+1 NAME Maren Julie /Halvorsen/
+1 SEX F
+1 FAMS @F13@
+1 FAMC @F26@
+1 BIRT
+2 DATE 3 AUG 1858
+2 PLAC Enebakk, Norge
+1 NOTE Ført som Maren Julie Thoresen, født Halvorsen, ved Ragnars dåp. Familien bodde i Stor Gade i Svelvik i 1900. Født 3. august 1858 på Dahlen. Gift 2. juni 1879 i Horten. Fødselsdato og farsnavn stemmer med dåpen.
+1 SOUR @Spd00000009573579@
+1 SOUR @Spd00000017556040@
+1 SOUR @Spf01037128000795@
+1 SOUR @Spd00000037693811@
+1 SOUR @Skb20060308060260@
+1 SOUR @Spd00000027343909@
+1 SOUR @Spv00000010069070@
+0 @I27@ INDI
+1 NAME Peder /Thoresen/
+1 SEX M
+1 FAMS @F13@
+1 FAMC @F27@
+1 BIRT
+2 DATE 27 JUL 1855
+2 PLAC Rygge, Norge
+1 NOTE Far til Ragnar og Thorleif. Dampskipsekspeditør i 1900. Tellingen i 1920 oppgir 27. juli 1855. Født 27. juli 1855 på Marielund i Rygge. Ved dåpen står Thorer Andreassen i originalen. Vielsen i Horten oppgir samme dato, gård og far.
+1 SOUR @Spd00000009573579@
+1 SOUR @Spf01037128000795@
+1 SOUR @Spf01073798001606@
+1 SOUR @Spv00000004503112@
+1 SOUR @Spv00000010069069@
+1 SOUR @Spd00000021902419@
+1 SOUR @Skb20060321010030@
 0 @I28@ INDI
 1 NAME Maren /Frantzdatter/
 1 SEX F
@@ -516,12 +542,15 @@
 1 BIRT
 2 DATE ABT 1874
 2 PLAC Nes eller Veldre, Hedmark, Norge
-1 NOTE Hjelthjelteie går igjen i konfirmasjonen, vielsen og datterens konfirmasjon. 8. januar 1873 i Veldre ved konfirmasjon, 8. januar 1874 i Nes i 1910. Vielsen sier også Nes og 1874.
+1 DEAT
+2 DATE OCT 1956
+1 NOTE Hjelthjelteie går igjen i konfirmasjonen, vielsen og datterens konfirmasjon. 8. januar 1873 i Veldre ved konfirmasjon, 8. januar 1874 i Nes i 1910. Vielsen sier også Nes og 1874. Død i oktober 1956. Dødsregisteret har samme fødselsdato som tellingen i 1910.
 1 SOUR @Spd00000001090620@
 1 SOUR @Spk00000002440725@
 1 SOUR @Spv00000001925322@
 1 SOUR @Spk00000000651316@
 1 SOUR @Spf01036477002686@
+1 SOUR @Spc00000001583683@
 0 @I38@ INDI
 1 NAME Mina Marie /Jensen/
 1 SEX F
@@ -570,7 +599,7 @@
 1 FAMS @F20@
 1 FAMC @F41@
 1 BIRT
-2 DATE 1856
+2 DATE 29 JUL 1856
 2 PLAC Filtvet, Hurum, Norge
 1 NOTE Født 29. juli og døpt 7. september. Matros ved vielsen i 1877 og skipsfører ved Ragnhilds dåp i 1894. I 1900 er navnet skrevet Anders Eliasen.
 1 SOUR @Spd00000000359847@
@@ -585,6 +614,8 @@
 1 BIRT
 2 DATE 1859
 2 PLAC Nord-Odal, Norge
+1 DEAT
+2 DATE 7 MAR 1943
 1 NOTE Gift på Sagene 14. mars 1891. Oppgitt født 3. mai i 1910-tellingen. Døde 7. mars 1943 på Tofte. Også skrevet Gurine. Vielsen oppgir far på Myra. Dåpen fra Myra under Haug har 24. mai. En annen Gorine bodde på Sannerud, så koblingen til Eli er sannsynlig.
 1 SOUR @Spv00000000816274@
 1 SOUR @Spd00000031352116@
@@ -645,17 +676,105 @@
 1 SOUR @Spv00000011047886@
 1 SOUR @Spv00000010873336@
 1 SOUR @Skb20060808020403@
+0 @I48@ INDI
+1 NAME Caroline Rebekka /Olsdatter/
+1 SEX F
+1 FAMS @F24@
+1 NOTE Begge dåpsinnførslene for Hilda Alette i Høland oppgir Caroline Rebekka. Hildas fødselsdato stemmer med tellingen i 1910.
+1 SOUR @Spd00000022959598@
+1 SOUR @Spd00000025909768@
+1 SOUR @Spv00000003329346@
+0 @I49@ INDI
+1 NAME Andreas /Olsen/
+1 SEX M
+1 FAMS @F24@
+1 NOTE Navngitt ved Hildas dåp i 1867 og ved vielsen i 1889. Flere menn i Høland het Andreas Olsen.
+1 SOUR @Spd00000022959598@
+1 SOUR @Spd00000025909768@
+1 SOUR @Spv00000003329346@
+0 @I50@ INDI
+1 NAME Kristine /Enersdatter/
+1 SEX F
+1 FAMS @F25@
+1 BIRT
+2 DATE ABT 1813
+1 NOTE Lars bodde med Ole og Kristine på Hestebråten i 1865. Dåpsavskriften har en umulig datorekkefølge. Et par med samme navn ble viet i Fet i 1835.
+1 SOUR @Spf01038017001662@
+1 SOUR @Spd00000020084794@
+1 SOUR @Spv00000009604574@
+0 @I51@ INDI
+1 NAME Ole /Amundsen/
+1 SEX M
+1 FAMS @F25@
+1 BIRT
+2 DATE ABT 1814
+1 NOTE Lars fra Hestebråten oppga Ole ved vielsen i 1889. Folketellingen fra 1865 gir omtrentlige år for begge foreldrene.
+1 SOUR @Spf01038017001662@
+1 SOUR @Spv00000003329346@
+1 SOUR @Spd00000020084794@
+1 SOUR @Spv00000009604574@
+0 @I52@ INDI
+1 NAME Bolette /Nilsdatter/
+1 SEX F
+1 FAMS @F26@
+1 BIRT
+2 DATE ABT 1839
+1 NOTE I ministerialboken, nr. 112, står Bolette. Klokkerbokens avskrift har Dorthea. Bolette står også ved en sannsynlig vielse i Enebakk 15. juli 1858. Årstallet er beregnet fra denne.
+1 SOUR @Spd00000037693811@
+1 SOUR @Skb20060308060260@
+1 SOUR @Spd00000027343909@
+1 SOUR @Spv00000003356299@
+1 SOUR @Spv00000009084651@
+0 @I53@ INDI
+1 NAME Halvor /Gulbrandsen/
+1 SEX M
+1 FAMS @F26@
+1 NOTE Far ved Maren Julies dåp og vielse. Gården står som Dahlen i ministerialboken. Avskriftene av en mulig vielse i 1858 spriker om navnene.
+1 SOUR @Spd00000037693811@
+1 SOUR @Skb20060308060260@
+1 SOUR @Spd00000027343909@
+1 SOUR @Spv00000010069070@
+0 @I54@ INDI
+1 NAME Vilhelmine /Pedersdatter/
+1 SEX F
+1 FAMS @F27@
+1 FAMC @F54@
+1 BIRT
+2 DATE ABT 1827
+2 PLAC Dillingeie, Rygge, Norge
+1 NOTE Gift i Rygge 23. juli 1852. Mor til Karen Anette, Peder og Andreas. Året er beregnet fra alderen ved vielsen.
+1 SOUR @Spd00000021902419@
+1 SOUR @Skb20060321010030@
+1 SOUR @Spv00000003871727@
+1 SOUR @Spd00000021901952@
+1 SOUR @Spd00000021902852@
+0 @I55@ INDI
+1 NAME Thorer /Andreassen/
+1 SEX M
+1 FAMS @F27@
+1 FAMC @F55@
+1 BIRT
+2 PLAC Vestby, Norge
+1 NOTE Thorer er far i den håndskrevne dåpslisten for Peder i 1855. I avskriften har gårdsnavnet kommet i farsfeltet. Også kalt Thore.
+1 SOUR @Skb20060321010030@
+1 SOUR @Spv00000010069069@
+1 SOUR @Spv00000003871726@
+1 SOUR @Spd00000021901952@
+1 SOUR @Spd00000021902852@
 0 @I56@ INDI
 1 NAME Anne Marie /Enersdatter/
 1 SEX F
 1 FAMS @F28@
 1 FAMC @F56@
 1 BIRT
-2 DATE ABT 1812
-1 NOTE Også skrevet Anne Maria. Gift med enkemannen Frantz Olsen på Huseby 1. oktober 1838. Året er beregnet fra alder ved vielsen.
+2 DATE 1812
+2 PLAC Huseby, Hurum, Norge
+1 NOTE Også skrevet Anne Maria. Gift med enkemannen Frantz Olsen på Huseby 1. oktober 1838. Året er beregnet fra alder ved vielsen. Døpt i 1812, konfirmert i 1827. Gården Huseby, foreldrene og alderen binder kildene sammen.
 1 SOUR @Spd00000005827049@
 1 SOUR @Spv00000000068465@
 1 SOUR @Spv00000009964324@
+1 SOUR @Spd00000006001077@
+1 SOUR @Spk00000000568944@
 0 @I57@ INDI
 1 NAME Frantz /Olsen/
 1 SEX M
@@ -764,15 +883,16 @@
 1 SOUR @Spf01038006000418@
 1 SOUR @Spf01052034000027@
 0 @I64@ INDI
-1 NAME Karen Soffie /Sakritsdatter/
+1 NAME Karen Sofie /Sakariasdatter/
 1 SEX F
 1 FAMS @F32@
 1 BIRT
-2 DATE 1832
+2 DATE ABT 1832
 2 PLAC Aurskog, Norge
-1 NOTE Tellingen i 1875 viser Anne Dortea som datter på samme gård som familien. Morens navn er uklart i dåpsavskriften. Stavemåten her er hentet fra tellingen.
+1 NOTE Folketellingen 1865 har Karen Sakariasdatter i Møllidalen med datteren Anne Dortea. I 1875 er fornavnene Karen Soffie.
 1 SOUR @Spf01052043000196@
 1 SOUR @Spd00000032660071@
+1 SOUR @Spf01038015000515@
 0 @I65@ INDI
 1 NAME Kristian /Hansen/
 1 SEX M
@@ -783,6 +903,7 @@
 1 NOTE Chrestian i tellingen i 1875. Husmann med jord. Mølledalen forekommer med flere skrivemåter.
 1 SOUR @Spf01052043000196@
 1 SOUR @Spv00000005676833@
+1 SOUR @Spf01038015000515@
 0 @I67@ INDI
 1 NAME Ingebret /Gudbrandsen/
 1 SEX M
@@ -795,105 +916,163 @@
 1 NAME Anne Birgitte /Christiansdatter/
 1 SEX F
 1 FAMS @F34@
+1 FAMC @F68@
 1 BIRT
 2 DATE ABT 1817
 2 PLAC Røyken, Norge
-1 NOTE Mor ved Karen Andreas dåp og konfirmasjon. Trolig samme Anne B. på Pælen i 1865. Foreldrekoblingen til Karen på Kjærholt er sannsynlig.
+1 NOTE Mor ved Karen Andreas dåp og konfirmasjon. Trolig samme Anne B. på Pælen i 1865. Foreldrekoblingen til Karen på Kjærholt er sannsynlig. Mulig født 29. mars 1817 på Klemetsrud. Gift 3. september 1846.
 1 SOUR @Spk00000000336665@
 1 SOUR @Spd00000000351673@
 1 SOUR @Spf01038094000755@
+1 SOUR @Spv00000000069954@
+1 SOUR @Spd00000011117342@
 0 @I69@ INDI
 1 NAME Christoffer /Nilsen/
 1 SEX M
 1 FAMS @F34@
+1 FAMC @F69@
 1 BIRT
 2 DATE ABT 1818
 2 PLAC Hurum, Norge
-1 NOTE Oppført som far ved Karen Andreas dåp og konfirmasjon. Vielsen har Kristoffer Larsen i farsfeltet og Kristoffer Nilsen som forlover. Fødselsår fra en mulig telling.
+1 NOTE Oppført som far ved Karen Andreas dåp og konfirmasjon. Vielsen har Kristoffer Larsen i farsfeltet og Kristoffer Nilsen som forlover. Fødselsår fra en mulig telling. Fra Kana ved vielsen med Anne Birgitte i 1846.
 1 SOUR @Spk00000000336665@
 1 SOUR @Spd00000000351673@
 1 SOUR @Spf01038094000755@
 1 SOUR @Spv00000000035784@
 1 SOUR @Skb20061101340208@
+1 SOUR @Spv00000000069954@
 0 @I70@ INDI
 1 NAME Andrine /Pedersdatter/
 1 SEX F
 1 FAMS @F35@
-1 NOTE Mor ved dåpen til Anders fra Østern i 1842. Sted, år og far stemmer med vielsen i 1876.
+1 FAMC @F70@
+1 BIRT
+2 DATE ABT 1800
+2 PLAC Asker, Norge
+1 NOTE Mor ved dåpen til Anders fra Østern i 1842. Sted, år og far stemmer med vielsen i 1876. Vielsen i 1827 peker mot Asker. Andrine fra Sem er en kandidat.
 1 SOUR @Spd00000005828591@
 1 SOUR @Spv00000000035784@
+1 SOUR @Spv00000000066951@
+1 SOUR @Spd00000002472516@
+1 SOUR @Spf01058218001501@
 0 @I71@ INDI
 1 NAME Anders /Larsen/
 1 SEX M
 1 FAMS @F35@
-1 NOTE Leilending på Østern. Nevnt ved sønnens dåp og vielse. Mulig gjenfunnet med Anders på Alderdomshvile i 1865.
+1 FAMC @F71@
+1 BIRT
+2 DATE ABT 1799
+1 NOTE Leilending på Østern. Nevnt ved sønnens dåp og vielse. Mulig gjenfunnet med Anders på Alderdomshvile i 1865. Året beregnet fra vielsen i 1827.
 1 SOUR @Spd00000005828591@
 1 SOUR @Spv00000000035784@
 1 SOUR @Spf01038094000068@
+1 SOUR @Spv00000000066951@
 0 @I72@ INDI
 1 NAME Lisa /Tollefsdatter/
 1 SEX F
 1 FAMS @F36@
+1 FAMC @F72@
 1 BIRT
-2 DATE 1844
-1 NOTE Oppført som Helgas mor både ved dåpen i 1873 og ved konfirmasjonen i 1887.
+2 DATE ABT 1845
+1 NOTE Oppført som Helgas mor både ved dåpen i 1873 og ved konfirmasjonen i 1887. Trolig født 20. april 1845 på Koldbergseie. Ved vielsen i 1871 peker alder og bosted mot denne dåpen. Helgas dåp har 1844.
 1 SOUR @Spd00000008821907@
 1 SOUR @Spk00000001212696@
+1 SOUR @Spv00000001929340@
+1 SOUR @Spv00000005682220@
+1 SOUR @Spd00000008889496@
 0 @I73@ INDI
 1 NAME Mathias /Johannesen/
 1 SEX M
 1 FAMS @F36@
+1 FAMC @F73@
 1 BIRT
-2 DATE 1843
-1 NOTE Også skrevet Matthias. Nevnt som far i tre innførsler for Helga.
+2 DATE ABT 1844
+1 NOTE Også skrevet Matthias. Nevnt som far i tre innførsler for Helga. Ved vielsen i 1871 står 1844 og Hundseie.
 1 SOUR @Spd00000008821907@
 1 SOUR @Spk00000001212696@
 1 SOUR @Spv00000001925322@
+1 SOUR @Spv00000001929340@
+1 SOUR @Spv00000005682220@
 0 @I74@ INDI
 1 NAME Amalie /Johnsdatter/
 1 SEX F
 1 FAMS @F37@
-1 NOTE Mor til Ole Andreassen på Hjelthjelteie ved konfirmasjonen. Samme bosted ved vielsen. Kildene har ett års forskjell i fødselsåret.
+1 FAMC @F74@
+1 BIRT
+2 DATE ABT 1853
+1 NOTE Mor til Ole Andreassen på Hjelthjelteie ved konfirmasjonen. Samme bosted ved vielsen. Kildene har ett års forskjell i fødselsåret. Registrert med ektefelle og sønnen Ole i 1875. Vielsen samme år gir farens navn.
 1 SOUR @Spk00000002440725@
 1 SOUR @Spv00000001925322@
+1 SOUR @Spv00000002151147@
+1 SOUR @Spv00000005007779@
+1 SOUR @Spf01052059003019@
 0 @I75@ INDI
 1 NAME Andreas /Olsen/
 1 SEX M
 1 FAMS @F37@
-1 NOTE Far til Ole både ved konfirmasjonen og ved vielsen i 1893.
+1 FAMC @F75@
+1 BIRT
+2 DATE 1852
+1 NOTE Far til Ole både ved konfirmasjonen og ved vielsen i 1893. Registrert med ektefelle og sønnen Ole i 1875. Vielsen samme år gir farens navn.
 1 SOUR @Spk00000002440725@
 1 SOUR @Spv00000001925322@
+1 SOUR @Spv00000002151147@
+1 SOUR @Spv00000005007779@
+1 SOUR @Spf01052059003019@
 0 @I76@ INDI
 1 NAME Oline Marie /Berntsdatter/
 1 SEX F
 1 FAMS @F38@
-1 NOTE Mor ved Minas dåp. Fødselsdatoen til Mina stemmer med tellingen i 1910.
+1 FAMC @F76@
+1 BIRT
+2 DATE ABT 1834
+1 NOTE Mor ved Minas dåp. Fødselsdatoen til Mina stemmer med tellingen i 1910. Vielsen oppgir alder som tilsier 1834. En mulig dåp og konfirmasjon har 1831.
 1 SOUR @Spd00000019984393@
 1 SOUR @Spf01036335017806@
+1 SOUR @Spv00000004772141@
+1 SOUR @Spv00000003756562@
+1 SOUR @Spd00000037500038@
+1 SOUR @Spk00000003089594@
 0 @I77@ INDI
 1 NAME Jens /Jensen/
 1 SEX M
 1 FAMS @F38@
-1 NOTE Ved Minas dåp og vielse i Fredrikstad. Også skrevet Jenssen.
+1 FAMC @F77@
+1 NOTE Ved Minas dåp og vielse i Fredrikstad. Også skrevet Jenssen. Gift 28. januar 1858 i Glemmen.
 1 SOUR @Spd00000019984393@
 1 SOUR @Spv00000004982332@
 1 SOUR @Spv00000004251742@
+1 SOUR @Spv00000004772141@
+1 SOUR @Spv00000003756562@
 0 @I78@ INDI
 1 NAME Lovise Hennriette /Pedersen/
 1 SEX F
 1 FAMS @F39@
-1 NOTE Sannsynlig mor. Dåpen til Axel Joseph har samme år og dag i måneden som tellingen, men desember i stedet for september.
+1 BIRT
+2 DATE ABT 1833
+2 PLAC Fredrikstad, Norge
+1 NOTE Sannsynlig mor. Dåpen til Axel Joseph har samme år og dag i måneden som tellingen, men desember i stedet for september. Gift 29. oktober 1865. I tellingen samme år bor ekteparet med sønnen Axel Joseph i Fredrikstad.
 1 SOUR @Spd00000019986625@
 1 SOUR @Spv00000004982332@
 1 SOUR @Spf01036335017806@
+1 SOUR @Spv00000005720352@
+1 SOUR @Spv00000003757144@
+1 SOUR @Spf01037981003014@
 0 @I79@ INDI
 1 NAME Olaves /Andersen/
 1 SEX M
 1 FAMS @F39@
-1 NOTE Ved vielsen står Olaus Andersen. Navneformen Olaves er hentet fra den sannsynlige dåpen.
+1 FAMC @F79@
+1 BIRT
+2 DATE ABT 1833
+2 PLAC Fredrikstad, Norge
+1 NOTE Ved vielsen står Olaus Andersen. Navneformen Olaves er hentet fra den sannsynlige dåpen. Gift 29. oktober 1865. I tellingen samme år bor ekteparet med sønnen Axel Joseph i Fredrikstad.
 1 SOUR @Spd00000019986625@
 1 SOUR @Spv00000004982332@
 1 SOUR @Spv00000004251742@
+1 SOUR @Spv00000005720352@
+1 SOUR @Spv00000003757144@
+1 SOUR @Spf01037981003014@
 0 @I80@ INDI
 1 NAME Henrika /Casparsdatter/
 1 SEX F
@@ -902,10 +1081,12 @@
 1 BIRT
 2 DATE 1820
 2 PLAC Kjekstadeie, Røyken, Norge
-1 NOTE Hendriche ved dåpen til Birgitte. I 1865 bodde Henrika med Bernt og datteren Bergithe i Husebyhagen. Gift i Røyken i 1844.
+1 NOTE Hendriche ved dåpen til Birgitte. I 1865 bodde Henrika med Bernt og datteren Bergithe i Husebyhagen. Gift i Røyken i 1844. Dåpen fra 1820 stemmer med år og sted ved vielsen.
 1 SOUR @Spd00000013363291@
 1 SOUR @Spf01038093002460@
 1 SOUR @Spv00000002811448@
+1 SOUR @Spd00000011118691@
+1 SOUR @Spd00000011118212@
 0 @I81@ INDI
 1 NAME Bernt /Pedersen/
 1 SEX M
@@ -1007,26 +1188,71 @@
 1 NAME Ottilde Marie /Olsdatter/
 1 SEX F
 1 FAMS @F45@
-1 NOTE Mor ved dåpen til Ole fra Bekkeeiet. Ole på Knem i 1920 har samme fødselsdato. Koblingen avhenger av identifikasjonen av Olga.
+1 FAMC @F90@
+1 BIRT
+2 DATE 17 JAN 1840
+2 PLAC Sande, Vestfold, Norge
+1 NOTE Mor ved dåpen til Ole fra Bekkeeiet. Ole på Knem i 1920 har samme fødselsdato. Koblingen avhenger av identifikasjonen av Olga. Født 17. januar. Gyltesøeie knytter dåpen til vielsen i 1861.
 1 SOUR @Spd00000009049327@
 1 SOUR @Spf01052806000868@
 1 SOUR @Spf01073805001358@
+1 SOUR @Spd00000009036491@
+1 SOUR @Spd00000009091887@
+1 SOUR @Spv00000001099005@
+1 SOUR @Spf01038110004369@
 0 @I91@ INDI
 1 NAME Bernt /Andersen/
 1 SEX M
 1 FAMS @F45@
-1 NOTE Far ved dåpen i Sande og i vielsen fra 1918. Koblingen avhenger av identifikasjonen av Olga.
+1 FAMC @F91@
+1 BIRT
+2 DATE ABT 1828
+2 PLAC Sande, Vestfold, Norge
+1 NOTE Far ved dåpen i Sande og i vielsen fra 1918. Koblingen avhenger av identifikasjonen av Olga. Sannsynlig født 1. februar 1828 i Sande. Navnet skrives både Bernt og Bernhard.
 1 SOUR @Spd00000009049327@
 1 SOUR @Spv00000011877671@
 1 SOUR @Spf01052806000868@
 1 SOUR @Spf01073805001358@
+1 SOUR @Spd00000009088740@
+1 SOUR @Spd00000009033320@
+1 SOUR @Spv00000001099005@
+1 SOUR @Spf01038110004369@
+0 @I109@ INDI
+1 NAME Peder /Hansen/
+1 SEX M
+1 FAMS @F54@
+1 NOTE Far til Vilhelmine ved vielsen i Rygge i 1852.
+1 SOUR @Spv00000003871727@
+0 @I111@ INDI
+1 NAME Andreas /Bottolfsen/
+1 SEX M
+1 FAMS @F55@
+1 NOTE Far til Thorer ved vielsen i Rygge i 1852. Vestby er et mulig sted å lete videre.
+1 SOUR @Spv00000003871726@
+0 @I112@ INDI
+1 NAME Berthe Maria /Ingebretsdatter/
+1 SEX F
+1 FAMS @F56@
+1 NOTE Gift med Ener i Hurum 22. oktober 1808. Konfirmasjonen til Anne Maria i 1827 gir også morens mellomnavn.
+1 SOUR @Spd00000006001077@
+1 SOUR @Spk00000000568944@
+1 SOUR @Spv00000000570882@
 0 @I113@ INDI
 1 NAME Ener /Amundsen/
 1 SEX M
 1 FAMS @F56@
-1 NOTE Far til Anne Marie ved vielsen på Hurum i 1838.
+1 FAMC @F113@
+1 BIRT
+2 DATE ABT 1777
+2 PLAC Huseby, Hurum, Norge
+1 NOTE Far til Anne Marie ved vielsen på Hurum i 1838. Døpt 20. april 1777 i Hurum. Tellingen oppgir 24 år på Huseby i 1801. Gift 22. oktober 1808.
 1 SOUR @Spv00000000068465@
 1 SOUR @Spv00000009964324@
+1 SOUR @Spd00000005970436@
+1 SOUR @Spf01058278001028@
+1 SOUR @Spv00000000570882@
+1 SOUR @Spd00000006001077@
+1 SOUR @Spk00000000568944@
 0 @I115@ INDI
 1 NAME Ole /Olsen/
 1 SEX M
@@ -1038,16 +1264,18 @@
 1 NAME Jøran /Bentsdatter/
 1 SEX F
 1 FAMS @F59@
-1 NOTE Mulig ane. Mor til Søren Christian døpt i Hurum i 1804. Ikke sikkert at barnet ble far til Hans Jørgen.
+1 NOTE Mulig ane. Mor til Søren Christian døpt i Hurum i 1804. Ikke sikkert at barnet ble far til Hans Jørgen. Paret ble viet i Hurum 6. november 1791. Koblingen til Søren er en hypotese.
 1 SOUR @Spd00000005984903@
 1 SOUR @Spf01038094002194@
+1 SOUR @Spv00000000570296@
 0 @I119@ INDI
 1 NAME Hans /Christensen/
 1 SEX M
 1 FAMS @F59@
-1 NOTE Mulig ane. Oppført på Biørnestadstrand da Søren Christian ble døpt i 1804. Voksenidentiteten er usikker.
+1 NOTE Mulig ane. Oppført på Biørnestadstrand da Søren Christian ble døpt i 1804. Voksenidentiteten er usikker. Paret ble viet i Hurum 6. november 1791. Koblingen til Søren er en hypotese.
 1 SOUR @Spd00000005984903@
 1 SOUR @Spf01038094002194@
+1 SOUR @Spv00000000570296@
 0 @I120@ INDI
 1 NAME Anne /Gudmundsdatter/
 1 SEX F
@@ -1137,13 +1365,131 @@
 1 SOUR @Spd00000038468814@
 1 SOUR @Spd00000038469099@
 1 SOUR @Spf01058212000020@
+0 @I136@ INDI
+1 NAME Oline /Andreasdatter/
+1 SEX F
+1 FAMS @F68@
+1 NOTE Sannsynlig mor til Anne Birgitte. Bruden var fra Bæstum, mens Christian var knyttet til Klemetsrud ved vielsen og ved dåpen.
+1 SOUR @Spd00000011117342@
+1 SOUR @Spv00000000920201@
+1 SOUR @Spv00000000069954@
+0 @I137@ INDI
+1 NAME Christian /Hansen/
+1 SEX M
+1 FAMS @F68@
+1 NOTE Oppgitt som far ved Anne Birgittes vielse i 1846. Navn, beregnet alder og Røyken passer med dåpen i 1817.
+1 SOUR @Spv00000000069954@
+1 SOUR @Spd00000011117342@
+1 SOUR @Spv00000000920201@
+0 @I139@ INDI
+1 NAME Nils /Johnsen/
+1 SEX M
+1 FAMS @F69@
+1 NOTE Oppgitt som far til Christoffer Nilsen ved vielsen med Anne Birgitte i Hurum i 1846.
+1 SOUR @Spv00000000069954@
+0 @I141@ INDI
+1 NAME Peder /Andersen/
+1 SEX M
+1 FAMS @F70@
+1 NOTE Oppgitt ved Andrines vielse. Barnet på Sem i Asker kan passe. Dåpen og tellingen gir ulike morsnavn, så moren står åpen.
+1 SOUR @Spv00000000066951@
+1 SOUR @Spd00000002472516@
+1 SOUR @Spf01058218001501@
+0 @I143@ INDI
+1 NAME Lars /Anderssen/
+1 SEX M
+1 FAMS @F71@
+1 NOTE Far til Anders Larssen ved vielsen i Hurum i 1827. Bostedet er skrevet Sem.
+1 SOUR @Spv00000000066951@
+0 @I144@ INDI
+1 NAME Rakel /Johannesdatter/
+1 SEX F
+1 FAMS @F72@
+1 NOTE Sannsynlig mor til Lisa. Koldbergseie, Tollef Thomassen og 1845 knytter dåpen til bruden fra 1871.
+1 SOUR @Spd00000008889496@
+1 SOUR @Spv00000001929340@
+0 @I145@ INDI
+1 NAME Tollef /Thomassen/
+1 SEX M
+1 FAMS @F72@
+1 NOTE Far til Lisa ved vielsen i Vardal. Navnet skrives også Tolly.
+1 SOUR @Spv00000001929340@
+1 SOUR @Spv00000005682220@
+1 SOUR @Spd00000008889496@
+0 @I147@ INDI
+1 NAME Johannes /Nielsen/
+1 SEX M
+1 FAMS @F73@
+1 NOTE Sannsynlig far. Ministerialboken har Nielsen og klokkerbokavskriften Kielsen. Originalene må sammenholdes før videre søk.
+1 SOUR @Spv00000001929340@
+1 SOUR @Spv00000005682220@
+0 @I149@ INDI
+1 NAME John /Olsen/
+1 SEX M
+1 FAMS @F74@
+1 NOTE Far til Amalie ved vielsen i Ringsaker. Familien med sønnen Ole på Blårud i 1875 passer med foreldreparet.
+1 SOUR @Spv00000002151147@
+1 SOUR @Spv00000005007779@
+1 SOUR @Spf01052059003019@
+0 @I151@ INDI
+1 NAME Ole /Amundsen/
+1 SEX M
+1 FAMS @F75@
+1 NOTE Navngitt ved Andreas og Amalies vielse 8. januar 1875. Andreas er knyttet til Stolpestadeie.
+1 SOUR @Spv00000002151147@
+1 SOUR @Spv00000005007779@
+1 SOUR @Spf01052059003019@
+0 @I152@ INDI
+1 NAME Susanna /Andreasdatter/
+1 SEX F
+1 FAMS @F76@
+1 NOTE Mulig mor til Oline Marie. Dåp og konfirmasjon stemmer på 5. desember 1831 og farens navn. Alder ved vielsen tilsier rundt 1834. Navnet står også som Susanne Andersdatter.
+1 SOUR @Spd00000037500038@
+1 SOUR @Spk00000003089594@
+1 SOUR @Spv00000004772141@
+0 @I153@ INDI
+1 NAME Bernt /Olsen/
+1 SEX M
+1 FAMS @F76@
+1 NOTE Far ved Olines vielse i 1858. Det gjenstår å bekrefte at bruden er barnet som ble født i Forstaden i 1831.
+1 SOUR @Spv00000004772141@
+1 SOUR @Spd00000037500038@
+1 SOUR @Spk00000003089594@
+0 @I155@ INDI
+1 NAME Jens /Jensen/
+1 SEX M
+1 FAMS @F77@
+1 NOTE Brudgommens far i ministerialboken for Glemmen i 1858. Far og sønn har samme navn.
+1 SOUR @Spv00000004772141@
+1 SOUR @Spv00000003756562@
+0 @I159@ INDI
+1 NAME Anders /Hansen/
+1 SEX M
+1 FAMS @F79@
+1 NOTE Far til Olaus ved vielsen i 1865. Folketellingen samme år viser losen Olaus, kona Louise Henriette og sønnen Axel Joseph.
+1 SOUR @Spv00000005720352@
+1 SOUR @Spv00000003757144@
+1 SOUR @Spf01037981003014@
+0 @I160@ INDI
+1 NAME Anne Maria /Hansdatter/
+1 SEX F
+1 FAMS @F80@
+1 NOTE Mor til Henricha på Kjekstad i 1820. Et barn med samme navn ble døpt i 1819. Vielsesregistrene har ulik måned i 1816.
+1 SOUR @Spd00000011118691@
+1 SOUR @Spd00000011118212@
+1 SOUR @Spv00000002744847@
+1 SOUR @Spv00000009857455@
 0 @I161@ INDI
 1 NAME Caspar /Hendriksen/
 1 SEX M
 1 FAMS @F80@
-1 NOTE Navngitt ved Henrikas vielse i Røyken i 1844.
+1 BIRT
+2 DATE ABT 1790
+1 NOTE Navngitt ved Henrikas vielse i Røyken i 1844. Gift i Røyken i 1816. Kildene spriker om måneden.
 1 SOUR @Spv00000002811448@
 1 SOUR @Spv00000009859001@
+1 SOUR @Spv00000002744847@
+1 SOUR @Spv00000009857455@
 0 @I163@ INDI
 1 NAME Peder /Pedersen/
 1 SEX M
@@ -1206,6 +1552,63 @@
 1 FAMS @F87@
 1 NOTE Far til Peder ved vielsen i Hobøl i 1854. Koblingen til Bernt på Tofte krever mer dokumentasjon.
 1 SOUR @Spv00000009752627@
+0 @I180@ INDI
+1 NAME Inger Marie /Jeremiasdatter/
+1 SEX F
+1 FAMS @F90@
+1 NOTE Oppført ved Ottildes dåp i Sande. Gyltesøeie ved dåpen går igjen som fødested ved vielsen.
+1 SOUR @Spd00000009036491@
+1 SOUR @Spd00000009091887@
+1 SOUR @Spv00000001099005@
+0 @I181@ INDI
+1 NAME Ole /Andersen/
+1 SEX M
+1 FAMS @F90@
+1 NOTE Far til Ottilde Marie ved dåpen i 1840. Både ministerialboken og klokkerboken oppgir ham.
+1 SOUR @Spd00000009036491@
+1 SOUR @Spd00000009091887@
+1 SOUR @Spv00000001099005@
+0 @I182@ INDI
+1 NAME Ellen /Jensdatter/
+1 SEX F
+1 FAMS @F91@
+1 BIRT
+2 DATE ABT 1795
+1 NOTE Også skrevet Eli og Elen. Farsnavnet og Murkasseleie knytter Bernt til dåpen i Sande. Året er fra foreldrenes sannsynlige vielse.
+1 SOUR @Spd00000009088740@
+1 SOUR @Spd00000009033320@
+1 SOUR @Spv00000001136500@
+1 SOUR @Spv00000001137588@
+0 @I183@ INDI
+1 NAME Anders /Bertelsen/
+1 SEX M
+1 FAMS @F91@
+1 BIRT
+2 DATE ABT 1800
+1 NOTE Navngitt ved vielsen til Bernhard i Sande. Samme far og bosted i dåpen til Bernt. Året bygger på den antatte vielsen i 1823.
+1 SOUR @Spd00000009088740@
+1 SOUR @Spd00000009033320@
+1 SOUR @Spv00000001099005@
+1 SOUR @Spv00000001136500@
+0 @I226@ INDI
+1 NAME Christine /Johannesdatter/
+1 SEX F
+1 FAMS @F113@
+1 NOTE Eener og Gunild ble døpt i Hurum samme dag i 1777 med samme foreldre fra Huseby. Ener er oppført med faren på Huseby nordre i 1801.
+1 SOUR @Spd00000005970436@
+1 SOUR @Spd00000005970443@
+1 SOUR @Spf01058278001028@
+0 @I227@ INDI
+1 NAME Amund /Olsen/
+1 SEX M
+1 FAMS @F113@
+1 BIRT
+2 DATE ABT 1737
+1 NOTE Enkemann og gårdbruker på Huseby nordre i 1801, da oppført som 64 år. Trolig begravet 23. desember 1812. Alderen da peker mot 1734.
+1 SOUR @Spd00000005970436@
+1 SOUR @Spd00000005970443@
+1 SOUR @Spf01058278001028@
+1 SOUR @Spg00000000505878@
 0 @I248@ INDI
 1 NAME Sophie /Hansdatter/
 1 SEX F
@@ -1500,10 +1903,19 @@
 0 @F12@ FAM
 1 HUSB @I25@
 1 WIFE @I24@
+1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 MARR
+2 DATE 7 JUN 1889
+2 PLAC Høland, Norge
+2 SOUR @Spv00000003329346@
 1 CHIL @I12@
 0 @F13@ FAM
 1 HUSB @I27@
 1 WIFE @I26@
+1 MARR
+2 DATE 2 JUN 1879
+2 PLAC Horten, Norge
+2 SOUR @Spv00000010069069@
 1 CHIL @I524@
 1 CHIL @I13@
 0 @F14@ FAM
@@ -1588,6 +2000,27 @@
 1 HUSB @I47@
 1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
 1 CHIL @I23@
+0 @F24@ FAM
+1 HUSB @I49@
+1 WIFE @I48@
+1 CHIL @I24@
+0 @F25@ FAM
+1 HUSB @I51@
+1 WIFE @I50@
+1 CHIL @I25@
+0 @F26@ FAM
+1 HUSB @I53@
+1 WIFE @I52@
+1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 CHIL @I26@
+0 @F27@ FAM
+1 HUSB @I55@
+1 WIFE @I54@
+1 MARR
+2 DATE 23 JUL 1852
+2 PLAC Rygge, Norge
+2 SOUR @Spv00000003871726@
+1 CHIL @I27@
 0 @F28@ FAM
 1 HUSB @I57@
 1 WIFE @I56@
@@ -1635,28 +2068,52 @@
 1 HUSB @I69@
 1 WIFE @I68@
 1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 MARR
+2 DATE 3 SEP 1846
+2 PLAC Hurum, Norge
+2 SOUR @Spv00000000069954@
 1 CHIL @I34@
 0 @F35@ FAM
 1 HUSB @I71@
 1 WIFE @I70@
+1 MARR
+2 DATE 29 OCT 1827
+2 PLAC Hurum, Norge
+2 SOUR @Spv00000000066951@
 1 CHIL @I35@
 0 @F36@ FAM
 1 HUSB @I73@
 1 WIFE @I72@
+1 MARR
+2 DATE 8 JAN 1871
+2 PLAC Vardal, Norge
+2 SOUR @Spv00000001929340@
 1 CHIL @I36@
 0 @F37@ FAM
 1 HUSB @I75@
 1 WIFE @I74@
 1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 MARR
+2 DATE 8 JAN 1875
+2 PLAC Ringsaker, Norge
+2 SOUR @Spv00000002151147@
 1 CHIL @I37@
 0 @F38@ FAM
 1 HUSB @I77@
 1 WIFE @I76@
+1 MARR
+2 DATE 28 JAN 1858
+2 PLAC Glemmen, Norge
+2 SOUR @Spv00000004772141@
 1 CHIL @I38@
 0 @F39@ FAM
 1 HUSB @I79@
 1 WIFE @I78@
 1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 MARR
+2 DATE 29 OCT 1865
+2 PLAC Glemmen, Norge
+2 SOUR @Spv00000005720352@
 1 CHIL @I39@
 0 @F40@ FAM
 1 HUSB @I81@
@@ -1692,9 +2149,24 @@
 1 HUSB @I91@
 1 WIFE @I90@
 1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 MARR
+2 DATE 22 FEB 1861
+2 PLAC Sande, Norge
+2 SOUR @Spv00000001099005@
 1 CHIL @I45@
+0 @F54@ FAM
+1 HUSB @I109@
+1 CHIL @I54@
+0 @F55@ FAM
+1 HUSB @I111@
+1 CHIL @I55@
 0 @F56@ FAM
 1 HUSB @I113@
+1 WIFE @I112@
+1 MARR
+2 DATE 22 OCT 1808
+2 PLAC Hurum, Norge
+2 SOUR @Spv00000000570882@
 1 CHIL @I56@
 0 @F57@ FAM
 1 HUSB @I115@
@@ -1725,8 +2197,53 @@
 1 HUSB @I127@
 1 WIFE @I126@
 1 CHIL @I63@
+0 @F68@ FAM
+1 HUSB @I137@
+1 WIFE @I136@
+1 MARR
+2 DATE 12 MAR 1813
+2 PLAC Røyken, Norge
+2 SOUR @Spv00000000920201@
+1 CHIL @I68@
+0 @F69@ FAM
+1 HUSB @I139@
+1 CHIL @I69@
+0 @F70@ FAM
+1 HUSB @I141@
+1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 CHIL @I70@
+0 @F71@ FAM
+1 HUSB @I143@
+1 CHIL @I71@
+0 @F72@ FAM
+1 HUSB @I145@
+1 WIFE @I144@
+1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 CHIL @I72@
+0 @F73@ FAM
+1 HUSB @I147@
+1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 CHIL @I73@
+0 @F74@ FAM
+1 HUSB @I149@
+1 CHIL @I74@
+0 @F75@ FAM
+1 HUSB @I151@
+1 CHIL @I75@
+0 @F76@ FAM
+1 HUSB @I153@
+1 WIFE @I152@
+1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 CHIL @I76@
+0 @F77@ FAM
+1 HUSB @I155@
+1 CHIL @I77@
+0 @F79@ FAM
+1 HUSB @I159@
+1 CHIL @I79@
 0 @F80@ FAM
 1 HUSB @I161@
+1 WIFE @I160@
 1 CHIL @I80@
 0 @F81@ FAM
 1 HUSB @I163@
@@ -1754,6 +2271,19 @@
 1 HUSB @I175@
 1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
 1 CHIL @I87@
+0 @F90@ FAM
+1 HUSB @I181@
+1 WIFE @I180@
+1 CHIL @I90@
+0 @F91@ FAM
+1 HUSB @I183@
+1 WIFE @I182@
+1 NOTE Foreslått forbindelse. Se personnotat og kilder før videre bruk.
+1 CHIL @I91@
+0 @F113@ FAM
+1 HUSB @I227@
+1 WIFE @I226@
+1 CHIL @I113@
 0 @F124@ FAM
 1 HUSB @I249@
 1 WIFE @I248@
@@ -2522,6 +3052,258 @@
 1 TITL Digitalarkivet · Peder og Thorleif · Svelvik 1920
 1 REPO @DA@
 1 NOTE https://www.digitalarkivet.no/pf01073798001606
+0 @Skb20060321010030@ SOUR
+1 TITL Digitalarkivet · Rygge · Peder, dåp nr. 51 i 1855 · original
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/kb20060321010030
+0 @Skb20060308060260@ SOUR
+1 TITL Digitalarkivet · Enebakk · Maren Julia, dåp nr. 112 i 1858 · original
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/kb20060308060260
+0 @Spd00000022959598@ SOUR
+1 TITL Digitalarkivet · Dåp · Hilda Alette · Ministerialbok for Høland prestegjeld 1862-1869 (0221P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000022959598
+0 @Spd00000025909768@ SOUR
+1 TITL Digitalarkivet · Dåp · Hilda Alette · Klokkerbok for Høland prestegjeld 1862-1869 (0221P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000025909768
+0 @Spv00000003329346@ SOUR
+1 TITL Digitalarkivet · Vielse · Lars Olsen · Ministerialbok for Høland prestegjeld, Hemnes sokn 1880-1897 (0221P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000003329346
+0 @Spf01038017001662@ SOUR
+1 TITL Digitalarkivet · Folketelling 1865 · Lars Olsen · Hestebraaten
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01038017001662
+0 @Spd00000020084794@ SOUR
+1 TITL Digitalarkivet · Dåp · Lars · Ministerialbok for Fet prestegjeld 1847-1859 (0227P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000020084794
+0 @Spd00000037693811@ SOUR
+1 TITL Digitalarkivet · Dåp · Maren Julia · Ministerialbok for Enebakk prestegjeld 1832-1861 (0229P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000037693811
+0 @Spd00000027343909@ SOUR
+1 TITL Digitalarkivet · Dåp · Maren Julie · Klokkerbok for Enebakk prestegjeld 1850-1866 (0229P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000027343909
+0 @Spv00000010069070@ SOUR
+1 TITL Digitalarkivet · Vielse · Maren Julie Halvorsen · Ministerialbok for Horten prestegjeld 1878-1887 (0703Q)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000010069070
+0 @Spv00000010069069@ SOUR
+1 TITL Digitalarkivet · Vielse · Peder Thoresen · Ministerialbok for Horten prestegjeld 1878-1887 (0703Q)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000010069069
+0 @Spd00000021902419@ SOUR
+1 TITL Digitalarkivet · Dåp · Peder · Ministerialbok for Rygge prestegjeld 1852-1871 (0136P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000021902419
+0 @Spc00000001767087@ SOUR
+1 TITL Digitalarkivet · Dødsregister · Berthe Ingerta Torp · Døde 1951-2017, årene 1969-1970
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pc00000001767087
+0 @Spc00000002160288@ SOUR
+1 TITL Digitalarkivet · Dødsregister · Halvard Torp · Døde 1951-2017, årene 1973-1974
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pc00000002160288
+0 @Spc00000002153999@ SOUR
+1 TITL Digitalarkivet · Dødsregister · Ragnhild Pedersen · Døde 1951-2017, årene 1973-1974
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pc00000002153999
+0 @Spc00000001583683@ SOUR
+1 TITL Digitalarkivet · Dødsregister · Ole Paulsberg · Døde 1951-2017, årene 1955-1956
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pc00000001583683
+0 @Spd00000006001077@ SOUR
+1 TITL Digitalarkivet · Dåp · Eener Amundsen · Ministerialbok for Hurum prestegjeld 1810-1815 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000006001077
+0 @Spk00000000568944@ SOUR
+1 TITL Digitalarkivet · Konfirmasjon · Anne Maria Eenersdatter · Ministerialbok for Hurum prestegjeld 1827-1846 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pk00000000568944
+0 @Spf01038015000515@ SOUR
+1 TITL Digitalarkivet · Folketelling 1865 · Kristian Hanssen · Mollidalen
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01038015000515
+0 @Spv00000000069954@ SOUR
+1 TITL Digitalarkivet · Vielse · Anne Birgitte Christiansdatter · Ministerialbok for Hurum prestegjeld 1827-1846 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000000069954
+0 @Spd00000011117342@ SOUR
+1 TITL Digitalarkivet · Dåp · Anne Birgitte · Ministerialbok for Røyken prestegjeld 1814-1832 (0627P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000011117342
+0 @Spv00000000066951@ SOUR
+1 TITL Digitalarkivet · Vielse · Anders Larssen · Ministerialbok for Hurum prestegjeld 1827-1846 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000000066951
+0 @Spd00000002472516@ SOUR
+1 TITL Digitalarkivet · Dåp · Andrine · Ministerialbok for Asker prestegjeld 1767-1807
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000002472516
+0 @Spf01058218001501@ SOUR
+1 TITL Digitalarkivet · Folketelling 1801 · Andrine Pedersdatter · Semb
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01058218001501
+0 @Spv00000001929340@ SOUR
+1 TITL Digitalarkivet · Vielse · Matthias Johannesen · Ministerialbok for Vardal prestegjeld 1867-1878 (0527Q)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000001929340
+0 @Spv00000005682220@ SOUR
+1 TITL Digitalarkivet · Vielse · Mathias Johannesen · Klokkerbok for Vardal prestegjeld 1869-1881 (0527Q)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000005682220
+0 @Spd00000008889496@ SOUR
+1 TITL Digitalarkivet · Dåp · Lise · Ministerialbok for Vardal prestegjeld 1831-1853 (0527Q)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000008889496
+0 @Spv00000002151147@ SOUR
+1 TITL Digitalarkivet · Vielse · Amalie Johnsdtr · Ministerialbok for Ringsaker prestegjeld 1870-1878 (0412P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000002151147
+0 @Spv00000005007779@ SOUR
+1 TITL Digitalarkivet · Vielse · Amalie Charlotte Johnsdatter · Klokkerbok for Ringsaker prestegjeld 1870-1878 (0412P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000005007779
+0 @Spf01052059003019@ SOUR
+1 TITL Digitalarkivet · Folketelling 1875 · Ole Andreassen · Blaarud
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01052059003019
+0 @Spv00000004772141@ SOUR
+1 TITL Digitalarkivet · Vielse · Jens Jensen · Ministerialbok for Fredrikstad prestegjeld, Glemmen sokn 1853-1862
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000004772141
+0 @Spv00000003756562@ SOUR
+1 TITL Digitalarkivet · Vielse · Jens Jensen · Klokkerbok for Glemmen prestegjeld 1852-1866 (0132Q)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000003756562
+0 @Spd00000037500038@ SOUR
+1 TITL Digitalarkivet · Dåp · Oline Marie · Klokkerbok for Glemmen prestegjeld 1816-1838 (0132Q)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000037500038
+0 @Spk00000003089594@ SOUR
+1 TITL Digitalarkivet · Konfirmasjon · Oline Marie Berntsdtr · Ministerialbok for Fredrikstad prestegjeld, Glemmen sokn 1838-1852
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pk00000003089594
+0 @Spv00000005720352@ SOUR
+1 TITL Digitalarkivet · Vielse · Olaus Andersen · Ministerialbok for Fredrikstad prestegjeld, Glemmen sokn 1862-1871
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000005720352
+0 @Spv00000003757144@ SOUR
+1 TITL Digitalarkivet · Vielse · Olaus Andersen · Klokkerbok for Glemmen prestegjeld 1852-1866 (0132Q)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000003757144
+0 @Spf01037981003014@ SOUR
+1 TITL Digitalarkivet · Folketelling 1865 · Olaus Andersen · !!
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01037981003014
+0 @Spd00000011118691@ SOUR
+1 TITL Digitalarkivet · Dåp · Henricha · Ministerialbok for Røyken prestegjeld 1814-1832 (0627P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000011118691
+0 @Spd00000011118212@ SOUR
+1 TITL Digitalarkivet · Dåp · Henricha · Ministerialbok for Røyken prestegjeld 1814-1832 (0627P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000011118212
+0 @Spd00000009036491@ SOUR
+1 TITL Digitalarkivet · Dåp · Ottilde Marie · Klokkerbok for Sande prestegjeld 1814-1847 (0713P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000009036491
+0 @Spd00000009091887@ SOUR
+1 TITL Digitalarkivet · Dåp · Ottilde Marie · Ministerialbok for Sande prestegjeld 1814-1847 (0713P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000009091887
+0 @Spv00000001099005@ SOUR
+1 TITL Digitalarkivet · Vielse · Ottilde Marie Olsd · Ministerialbok for Sande prestegjeld 1847-1864 (0713P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000001099005
+0 @Spf01038110004369@ SOUR
+1 TITL Digitalarkivet · Folketelling 1865 · Bernt Andersen · Warbergeie
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01038110004369
+0 @Spd00000009088740@ SOUR
+1 TITL Digitalarkivet · Dåp · Bernt · Ministerialbok for Sande prestegjeld 1814-1847 (0713P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000009088740
+0 @Spd00000009033320@ SOUR
+1 TITL Digitalarkivet · Dåp · Bernt · Klokkerbok for Sande prestegjeld 1814-1847 (0713P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000009033320
+0 @Spd00000005970436@ SOUR
+1 TITL Digitalarkivet · Dåp · Eener · Ministerialbok for Hurum prestegjeld 1771-1810 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000005970436
+0 @Spf01058278001028@ SOUR
+1 TITL Digitalarkivet · Folketelling 1801 · Ener Amundsen · Husebye Nordre
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pf01058278001028
+0 @Spv00000000570882@ SOUR
+1 TITL Digitalarkivet · Vielse · Eener Amundsen · Ministerialbok for Hurum prestegjeld 1771-1810 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000000570882
+0 @Spv00000000570296@ SOUR
+1 TITL Digitalarkivet · Vielse · Hans Christensen · Ministerialbok for Hurum prestegjeld 1771-1810 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000000570296
+0 @Spv00000002744847@ SOUR
+1 TITL Digitalarkivet · Vielse · Casper Henrichs · Ministerialbok for Røyken prestegjeld 1814-1832 (0627P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000002744847
+0 @Spv00000009857455@ SOUR
+1 TITL Digitalarkivet · Vielse · Casper Hendriksen Haug · Klokkerbok for Røyken prestegjeld 1814-1856 (0627P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000009857455
+0 @Spv00000009604574@ SOUR
+1 TITL Digitalarkivet · Vielse · Ole Amundsen · Klokkerbok for Fet prestegjeld 1815-1842 (0227P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000009604574
+0 @Spv00000003356299@ SOUR
+1 TITL Digitalarkivet · Vielse · Halvor Guttormsen · Klokkerbok for Enebakk prestegjeld 1850-1866 (0229P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000003356299
+0 @Spv00000009084651@ SOUR
+1 TITL Digitalarkivet · Vielse · Halvor Gulbrandsen · Ministerialbok for Enebakk prestegjeld 1832-1882 (0229P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000009084651
+0 @Spv00000003871727@ SOUR
+1 TITL Digitalarkivet · Vielse · Vilhelmine Pedersdatter · Ministerialbok for Rygge prestegjeld 1852-1871 (0136P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000003871727
+0 @Spd00000021901952@ SOUR
+1 TITL Digitalarkivet · Dåp · Thorer Andreasen · Ministerialbok for Rygge prestegjeld 1852-1871 (0136P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000021901952
+0 @Spd00000021902852@ SOUR
+1 TITL Digitalarkivet · Dåp · Thorer Andreasen · Ministerialbok for Rygge prestegjeld 1852-1871 (0136P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000021902852
+0 @Spv00000003871726@ SOUR
+1 TITL Digitalarkivet · Vielse · Thorer Andreassen · Ministerialbok for Rygge prestegjeld 1852-1871 (0136P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000003871726
+0 @Spv00000000920201@ SOUR
+1 TITL Digitalarkivet · Vielse · Chrestian Hansen · Ministerialbok for Røyken prestegjeld 1782-1813 (0627P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000000920201
+0 @Spv00000001136500@ SOUR
+1 TITL Digitalarkivet · Vielse · Anders Bertelson · Klokkerbok for Sande prestegjeld 1814-1847 (0713P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000001136500
+0 @Spv00000001137588@ SOUR
+1 TITL Digitalarkivet · Vielse · Anders Berthelsen · Ministerialbok for Sande prestegjeld 1814-1847 (0713P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pv00000001137588
+0 @Spd00000005970443@ SOUR
+1 TITL Digitalarkivet · Dåp · Gunild · Ministerialbok for Hurum prestegjeld 1771-1810 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pd00000005970443
+0 @Spg00000000505878@ SOUR
+1 TITL Digitalarkivet · Gravferd · Amund Olsen · Ministerialbok for Hurum prestegjeld 1810-1815 (0628P)
+1 REPO @DA@
+1 NOTE https://www.digitalarkivet.no/pg00000000505878
 0 @Spd00000017890952@ SOUR
 1 TITL Digitalarkivet · Kirkebok · Bjarne Hansen Torp (1911)
 1 REPO @DA@
